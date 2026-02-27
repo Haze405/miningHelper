@@ -9,6 +9,7 @@ This repository can be added as an **extension** in MakeCode.
 * click on **New Project**
 * click on **Extensions** under the gearwheel menu
 * search for **https://github.com/haze405/mininghelper** and import
+* Use mining commands such as 'mine', 'crossmine', 'boom', and 'kit' in chat. 
 
 ## Edit this project
 
